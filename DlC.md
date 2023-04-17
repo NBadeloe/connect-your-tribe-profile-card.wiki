@@ -3,7 +3,9 @@ Voor het analayseren van de vraag heb ik voornamelijk gekeken naar de whois.fdnd
 
 ![image](https://user-images.githubusercontent.com/48018083/232350808-933e6936-7a73-4e8c-9f4e-58477af806a9.png)
 
-Wat nodig is voor dit project is om alleen 1 member op te halen. Dit kan door en GET en de id van de member te sturen naar de api
+Wat nodig is voor dit project is om alleen 1 member op te halen. Dit kan door en GET en de id van de member te sturen naar de api om de bijbehorende data op te halen.
+![image](https://user-images.githubusercontent.com/48018083/232351356-585b7df7-6dd9-4cb2-b53b-5a75708445eb.png)
+
 # Ontwerpen
 Het ontwerp heb ik zonder voorwerk gedaan om dat ik wilde focussen op de technologie achter het ophalen van data uit een api. Ik heb wel een heel klein beetje gespeeld met fonts
 
